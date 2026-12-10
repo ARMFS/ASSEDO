@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASSEDO.ca</title>
+    <title>ASSÉA.ca</title>
 
     <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & DM Sans (Clean Sans) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -23,13 +23,15 @@
                         sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
                     },
                     colors: {
-                        parchment: '#FAF6EE',
-                        sand: '#F2EAE0',
-                        espresso: '#231F1B',
-                        charcoal: '#4A423A',
-                        bronze: '#9C7346',
-                        terracotta: '#B66A4A',
-                        stone: '#C8B9A6',
+                        parchment: '#F6F1E7',
+                        sand: '#EFE7D9',
+                        espresso: '#231D19',
+                        taupe: '#6E6258',
+                        bronze: '#9A7248',
+                        terracotta: '#B36A4C',
+                        gold: '#B8925A',
+                        sepia: '#7D6752',
+                        stone: '#D6C8B6',
                     }
                 }
             }
@@ -37,10 +39,10 @@
     </script>
 
     <style>
-        /* Warm parchment radial gradient background */
+        /* Warm ivory to parchment radial gradient background */
         body {
-            background: radial-gradient(circle at 50% 45%, #FAF6EE 0%, #F6EFE5 52%, #F2EAE0 100%);
-            color: #231F1B;
+            background: radial-gradient(circle at 50% 45%, #F6F1E7 0%, #F3ECE0 52%, #EFE7D9 100%);
+            color: #231D19;
             overflow-x: hidden;
         }
 
@@ -79,7 +81,7 @@
     <!-- Gentle Radial Parchment Halo behind center text for razor-sharp legibility -->
     <div
         class="fixed inset-0 pointer-events-none z-0"
-        style="background: radial-gradient(ellipse 46% 38% at 50% 50%, rgba(250, 246, 238, 0.88) 0%, rgba(250, 246, 238, 0.62) 48%, rgba(250, 246, 238, 0.0) 100%);"
+        style="background: radial-gradient(ellipse 46% 38% at 50% 50%, rgba(246, 241, 231, 0.90) 0%, rgba(246, 241, 231, 0.64) 48%, rgba(246, 241, 231, 0.0) 100%);"
         aria-hidden="true"
     ></div>
 
@@ -92,45 +94,45 @@
     <main class="relative z-10 flex-grow flex flex-col items-center justify-center px-6 py-16 text-center max-w-2xl mx-auto w-full">
 
         <!-- Quiet Status Label -->
-        <p class="animate-fade-up text-xs sm:text-sm uppercase tracking-[0.28em] text-charcoal/85 font-medium mb-5">
+        <p class="animate-fade-up text-xs sm:text-sm uppercase tracking-[0.28em] text-taupe font-medium mb-5">
             Currently in Preparation
         </p>
 
         <!-- Centerpiece Editorial Wordmark -->
         <h1 class="animate-fade-up font-serif text-5xl sm:text-7xl md:text-8xl font-semibold tracking-[0.03em] text-espresso leading-none select-all">
-            ASSEDO<span class="text-terracotta font-medium text-4xl sm:text-5xl md:text-6xl tracking-normal">.ca</span>
+            ASSÉA<span class="text-terracotta font-medium text-4xl sm:text-5xl md:text-6xl tracking-normal">.ca</span>
         </h1>
 
-        <!-- Warm Bronze Geometric Divider -->
+        <!-- Warm Bronze & Antique Gold Geometric Divider -->
         <div class="animate-fade-up-delayed flex items-center justify-center gap-3 my-8 w-full max-w-xs" aria-hidden="true">
-            <span class="h-px flex-grow bg-gradient-to-r from-transparent via-bronze/65 to-bronze/90"></span>
+            <span class="h-px flex-grow bg-gradient-to-r from-transparent via-gold/70 to-bronze/90"></span>
             <svg class="w-3.5 h-3.5 text-bronze" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25">
                 <rect x="8" y="1.5" width="9.19" height="9.19" transform="rotate(45 8 1.5)" />
                 <circle cx="8" cy="8" r="1.5" fill="currentColor" stroke="none" />
             </svg>
-            <span class="h-px flex-grow bg-gradient-to-l from-transparent via-bronze/65 to-bronze/90"></span>
+            <span class="h-px flex-grow bg-gradient-to-l from-transparent via-gold/70 to-bronze/90"></span>
         </div>
 
         <!-- Subtle Coming Soon Subtitle -->
-        <p class="animate-fade-up-delayed text-charcoal text-base sm:text-lg font-light tracking-wide max-w-md mb-10">
-            Coming Soon.
+        <p class="animate-fade-up-delayed text-taupe text-base sm:text-lg font-normal tracking-wide max-w-md mb-10">
+            Coming Soon
         </p>
 
         <!-- Direct Email Inquiry Link -->
         <div class="animate-fade-up-late flex flex-col items-center gap-2.5">
-            <span class="text-[11px] uppercase tracking-[0.26em] text-charcoal/80 font-medium">
+            <span class="text-[11px] uppercase tracking-[0.26em] text-taupe font-medium">
                 Inquiries
             </span>
             <a
-                href="mailto:info@assedo.ca"
-                class="group inline-flex items-center gap-2.5 px-5 py-2.5 rounded-lg bg-parchment/80 backdrop-blur-sm border border-stone/90 text-espresso hover:border-bronze hover:text-terracotta transition-all duration-300 shadow-sm"
+                href="mailto:info@assea.ca"
+                class="group inline-flex items-center gap-2.5 px-5 py-2.5 rounded-lg bg-parchment/85 backdrop-blur-sm border border-stone/90 text-espresso hover:border-bronze hover:text-terracotta transition-all duration-300 shadow-sm"
             >
                 <svg class="w-4 h-4 text-bronze group-hover:text-terracotta transition-colors duration-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <rect x="3" y="5" width="18" height="14" rx="2" />
                     <path d="M3 7l9 6 9-6" />
                 </svg>
                 <span class="relative text-sm sm:text-base font-normal tracking-wide">
-                    info@assedo.ca
+                    info@assea.ca
                     <span class="block h-px w-0 bg-terracotta group-hover:w-full transition-all duration-300"></span>
                 </span>
             </a>
@@ -139,8 +141,8 @@
 
     <!-- Minimal Footer -->
     <footer class="relative z-10 w-full py-6 px-6 text-center">
-        <p class="text-xs tracking-widest text-charcoal/75">
-            &copy; 2026 ASSEDO.ca
+        <p class="text-xs tracking-widest text-taupe/85">
+            &copy; 2026 ASSÉA.ca
         </p>
     </footer>
 
@@ -162,20 +164,20 @@
             let smoothMouseX = 0;
             let smoothMouseY = 0;
 
-            // Warm drafting ink palette (clearly visible 0.22 - 0.55 opacities)
+            // Warm drafting ink palette (bronze, terracotta, antique gold, sepia)
             const INK = {
-                minorGrid: 'rgba(156, 115, 70, 0.14)',
-                majorGrid: 'rgba(156, 115, 70, 0.26)',
-                axis: 'rgba(74, 66, 58, 0.34)',
-                bronze: 'rgba(156, 115, 70, 0.46)',
-                bronzeSoft: 'rgba(156, 115, 70, 0.28)',
-                terracotta: 'rgba(182, 106, 74, 0.52)',
-                terracottaSoft: 'rgba(182, 106, 74, 0.24)',
-                terracottaFill: 'rgba(182, 106, 74, 0.10)',
-                bronzeFill: 'rgba(156, 115, 70, 0.08)',
-                sepia: 'rgba(74, 66, 58, 0.44)',
-                sepiaLight: 'rgba(74, 66, 58, 0.28)',
-                highlight: 'rgba(182, 106, 74, 0.78)'
+                minorGrid: 'rgba(184, 146, 90, 0.16)',
+                majorGrid: 'rgba(154, 114, 72, 0.28)',
+                axis: 'rgba(125, 103, 82, 0.38)',
+                bronze: 'rgba(154, 114, 72, 0.50)',
+                bronzeSoft: 'rgba(184, 146, 90, 0.34)',
+                terracotta: 'rgba(179, 106, 76, 0.54)',
+                terracottaSoft: 'rgba(179, 106, 76, 0.28)',
+                terracottaFill: 'rgba(179, 106, 76, 0.11)',
+                bronzeFill: 'rgba(154, 114, 72, 0.09)',
+                sepia: 'rgba(125, 103, 82, 0.52)',
+                sepiaLight: 'rgba(125, 103, 82, 0.32)',
+                highlight: 'rgba(179, 106, 76, 0.80)'
             };
 
             // Drifting classical mathematical notations & formulas
